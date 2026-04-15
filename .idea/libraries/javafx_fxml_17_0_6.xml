@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="javafx-fxml-17.0.6">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/jar/javafx-fxml-17.0.6.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="jar://$USER_HOME$/Desktop/jar/javafx-fxml-17.0.6.jar!/" recursive="false" />
+  </library>
+</component>

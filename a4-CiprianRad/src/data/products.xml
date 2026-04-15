@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<products>
+    <product id="225">
+        <category>vegetables</category>
+        <name>carrot</name>
+        <price>5</price>
+    </product>
+    <product id="202">
+        <category>snacks</category>
+        <name>chips</name>
+        <price>5</price>
+    </product>
+    <product id="203">
+        <category>staple</category>
+        <name>rice</name>
+        <price>2</price>
+    </product>
+    <product id="204">
+        <category>sweets</category>
+        <name>biscuits</name>
+        <price>7</price>
+    </product>
+    <product id="205">
+        <category>pastry</category>
+        <name>bread</name>
+        <price>1</price>
+    </product>
+    <product id="206">
+        <category>sweets</category>
+        <name>cinnamon rolls</name>
+        <price>3</price>
+    </product>
+    <product id="207">
+        <category>fruits</category>
+        <name>banana</name>
+        <price>6</price>
+    </product>
+</products>

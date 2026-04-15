@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<orders>
+    <order id="114">
+        <delivery_date>2025-11-11</delivery_date>
+        <products>
+            <product id="202">
+                <category>snacks</category>
+                <name>chips</name>
+                <price>5</price>
+            </product>
+            <product id="203">
+                <category>staple</category>
+                <name>rice</name>
+                <price>2</price>
+            </product>
+        </products>
+    </order>
+</orders>

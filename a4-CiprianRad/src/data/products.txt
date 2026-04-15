@@ -1,0 +1,9 @@
+192;sweets;biscuits;7
+193;pastry;bread;1
+194;sweets;cinnamon rolls;3
+466;cereal;corn flakes;4
+195;cheese;emmental;18
+582;electric;laptop;200
+219;snacks;chips;10
+190;snacks;chips;5
+191;staple;rice;2
